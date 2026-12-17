@@ -1,0 +1,34 @@
+/*
+  West Warren color scheme. Same family as the Stoughton site (cream paper,
+  near-black ink, torn-paper labels) but with a deep evergreen in place of
+  terracotta and a warm gold accent, so the two sites look related but distinct.
+  Only applies inside the West Warren pages.
+*/
+.ww-theme {
+  --primary: #2F5D4E;
+  --primary-light: #3F7562;
+  --primary-dark: #22463A;
+  --accent: #F2D48A;
+  --accent-dark: #E3BE5F;
+  --surface: #ECEBE0;
+}
+
+.ww-theme ::selection {
+  background: var(--accent);
+  color: var(--ink);
+}
+
+.ww-theme .bg-evergreen {
+  background-color: var(--primary-dark);
+  color: #fff;
+}
+
+.ww-theme .btn-gold {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--ink);
+}
+.ww-theme .btn-gold:hover {
+  background: #fff;
+  border-color: #fff;
+}
